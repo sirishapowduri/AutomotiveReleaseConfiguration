@@ -1,0 +1,30 @@
+
+{
+    "release_name": "EV_Truck_Release_1.0",
+    "vehicle": "Electric Truck",
+    "release_date": "2026-12-18",
+    "required_components": [
+        "BMS",
+        "VCU",
+        "MCU",
+        "BCU"
+    ],
+    "components": [
+        {
+            "name": "BMS",
+            "version": "2.1.0"
+        },
+        {
+            "name": "VCU",
+            "version": "3.0.1"
+        },
+        {
+            "name": "MCU",
+            "version": "1.5.0"
+        },
+        {
+            "name": "BCU",
+            "version": "2.2.0"
+        }
+    ]
+}
