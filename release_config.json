@@ -12,7 +12,7 @@
     "components": [
         {
             "name": "BMS",
-            "version": "Invalid"
+            "version": "2.1.0"
         },
         {
             "name": "VCU",
