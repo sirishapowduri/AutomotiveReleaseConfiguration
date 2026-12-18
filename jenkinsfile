@@ -1,0 +1,39 @@
+
+pipeline {
+    agent any
+
+    stages {
+        stage('Welcome') {
+            steps {
+                echo 'Starting Automotive Software Release Pipeline'
+            }
+        }
+
+        stage('Check Python') {
+            steps {
+                bat '"C:\\Users\\siree\\AppData\\Local\\Programs\\Python\\Python313\\python.exe" --version'
+            }
+        }
+
+        stage('Validate Release') {
+            steps {
+                bat '"C:\\Users\\siree\\AppData\\Local\\Programs\\Python\\Python313\\python.exe" validate_release.py'
+            }
+        }
+
+        stage('Complete') {
+            steps {
+                echo 'Automotive software release validation completed!'
+            }
+        }
+    }
+
+    post {
+        success {
+            echo 'PIPELINE STATUS: SUCCESS'
+        }
+        failure {
+            echo 'PIPELINE STATUS: FAILED'
+        }
+    }
+}
